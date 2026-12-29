@@ -5,7 +5,7 @@ const safeEyo = new Eyo();
 safeEyo.dictionary.set(safeDictionary);
 
 /**
- * Типографиктор и ёфикатор
+ * Типографика и ёфикатор
  * @param text 
  * @returns 
  */
@@ -226,7 +226,7 @@ function processTextPre(text: string): string {
     // 2) Запятая ПЕРЕД вводным словом, если оно НЕ в начале предложения
     r(
         new RegExp(
-            `(?<=[^\\s.!?;:…])\\s+(${introWords})(?=\\s|,|$)`,
+            `(?<=[^\\s.!?;:…—–\\-«»"'(\\[])\\s+(${introWords})(?=\\s|,|$)`,
             'gu'
         ),
         ', $1'
